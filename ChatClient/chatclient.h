@@ -11,6 +11,7 @@ public:
     explicit ChatClient(QObject *parent = nullptr);
 
 signals:
+    void jsonReceived(const QJsonObject &docObj);
     void connected();
     void messageReceived(const QString &text);
 
